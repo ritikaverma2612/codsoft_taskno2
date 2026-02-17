@@ -1,0 +1,115 @@
+/* navbar */
+#navbar {
+    flex-direction: column;
+}
+
+#navbar ul li {
+    list-style: none;
+    padding: 1rem 0.8rem;
+
+}
+
+/* Home section */
+#home {
+    height: 400px;
+    padding: 0 97px;
+}
+
+#home::before {
+    height: 35em
+}
+
+#home h1 {
+    font-size: 2rem;
+}
+
+#home p {
+    font-size: 1.5rem;
+}
+
+/* services section */
+#services {
+    flex-direction: column;
+}
+
+#services .box img {
+    height: 70px;
+}
+
+#services-container h1 {
+    font-size: 2rem;
+}
+
+#services .box p {
+    font-size: 18px;
+}
+
+/* client section */
+#client {
+    flex-wrap: wrap;
+}
+
+#client .client-item img {
+    height: 3.4rem;
+    padding: 5px;
+}
+
+/* contact section */
+#contact-box {}
+
+#contact #contact-box .form-group input {
+    width: 22rem;
+}
+
+#contact #contact-box .form-group #message {
+    width: 22rem;
+}
+
+#contact #contact-box .submit input {
+    width: 22rem;
+}
+
+@media screen and (max-width: 400px) {
+    #contact #contact-box .form-group input {
+        width: 11rem;
+    }
+
+    #contact #contact-box .form-group #message {
+        width: 11rem;
+    }
+
+    #contact #contact-box .submit input {
+        width: 11rem;
+    }
+
+    #home::before {
+        height: 37em
+    }
+
+    .h-primary {
+        font-size: 1.5rem;
+    }
+
+    .h-secondary {
+        font-size: 1rem;
+    }
+
+    #home p {
+        font-size: 1rem;
+    }
+
+    #services .box p {
+        font-size: 13px;
+    }
+}
+
+/* footer */
+
+/* utility element */
+.h-primary {
+    font-size: 2em;
+}
+
+.btn {
+    font-size: 1rem;
+}
